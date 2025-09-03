@@ -1,0 +1,47 @@
+body {
+background-color: #dcdcdc;
+margin: 0;
+padding: 20px;
+font-family: Arial, sans-serif; 
+}
+
+h1 {
+color: rgb(5, 7, 8);
+font-size: 2rem;
+margin-bottom: 1rem;
+}
+
+
+main p {
+font-family: Arial, sans-serif;
+line-height: 1.6;
+margin: 0 0 1rem 0;
+}
+
+ul {
+color: rgb(21, 117, 155); 
+font-weight: bold; 
+list-style-type: disc;S
+margin-left: 20px;
+}
+
+
+ul li {
+margin-bottom: 10px; 
+}
+
+
+img {
+width: 300px; 
+border: 2px solid black; 
+border-radius: 10px; 
+}
+
+.caixa {
+background-color: rgb(145, 219, 238);
+text-align: center; 
+margin: 20px auto; 
+padding: 15px;
+border-radius: 8px;
+width: 80%;
+}
